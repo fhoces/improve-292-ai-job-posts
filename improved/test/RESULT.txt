@@ -1,0 +1,136 @@
+MADE UP, FOR EXECUTION ONLY
+Execution test on made-up files: only passed or failed is recorded.
+
+[window=employer spam=keep apps-post=first] build_outcomes.py finishes: passed
+[window=employer spam=keep apps-post=first] output carries the made-up header line: passed
+[window=employer spam=keep apps-post=first] one row per allocated employer: passed
+[window=employer spam=keep apps-post=first] outcomes are 0/1 where binary and num_apps is 0 without a post: passed
+[window=employer spam=keep apps-post=first] edge E1 (post on day 15) follows the window rule: passed
+[window=employer spam=keep apps-post=first] edge E2 (post after August 3, day 10) follows the window rule: passed
+[window=employer spam=keep apps-post=first] edge E3 (spam-only poster) follows the spam rule: passed
+[window=employer spam=keep apps-post=first] edge E4 (two posts) follows the first-post rule: passed
+[window=employer spam=keep apps-post=first se=classical] table3.py finishes: passed
+[window=employer spam=keep apps-post=first se=classical] estimate file carries the made-up header line: passed
+[window=employer spam=keep apps-post=first se=classical] planted effect on posting inside the 95 percent interval: passed
+[window=employer spam=keep apps-post=first se=classical] percent effect equals b1/b0: passed
+[window=employer spam=keep apps-post=first se=hc1] table3.py finishes: passed
+[window=employer spam=keep apps-post=first se=hc1] estimate file carries the made-up header line: passed
+[window=employer spam=keep apps-post=first se=hc1] planted effect on posting inside the 95 percent interval: passed
+[window=employer spam=keep apps-post=first se=hc1] percent effect equals b1/b0: passed
+[window=employer spam=keep apps-post=all] build_outcomes.py finishes: passed
+[window=employer spam=keep apps-post=all] output carries the made-up header line: passed
+[window=employer spam=keep apps-post=all] one row per allocated employer: passed
+[window=employer spam=keep apps-post=all] outcomes are 0/1 where binary and num_apps is 0 without a post: passed
+[window=employer spam=keep apps-post=all] edge E1 (post on day 15) follows the window rule: passed
+[window=employer spam=keep apps-post=all] edge E2 (post after August 3, day 10) follows the window rule: passed
+[window=employer spam=keep apps-post=all] edge E3 (spam-only poster) follows the spam rule: passed
+[window=employer spam=keep apps-post=all] edge E4 (two posts) follows the first-post rule: passed
+[window=employer spam=keep apps-post=all se=classical] table3.py finishes: passed
+[window=employer spam=keep apps-post=all se=classical] estimate file carries the made-up header line: passed
+[window=employer spam=keep apps-post=all se=classical] planted effect on posting inside the 95 percent interval: passed
+[window=employer spam=keep apps-post=all se=classical] percent effect equals b1/b0: passed
+[window=employer spam=keep apps-post=all se=hc1] table3.py finishes: passed
+[window=employer spam=keep apps-post=all se=hc1] estimate file carries the made-up header line: passed
+[window=employer spam=keep apps-post=all se=hc1] planted effect on posting inside the 95 percent interval: passed
+[window=employer spam=keep apps-post=all se=hc1] percent effect equals b1/b0: passed
+[window=employer spam=drop apps-post=first] build_outcomes.py finishes: passed
+[window=employer spam=drop apps-post=first] output carries the made-up header line: passed
+[window=employer spam=drop apps-post=first] one row per allocated employer: passed
+[window=employer spam=drop apps-post=first] outcomes are 0/1 where binary and num_apps is 0 without a post: passed
+[window=employer spam=drop apps-post=first] edge E1 (post on day 15) follows the window rule: passed
+[window=employer spam=drop apps-post=first] edge E2 (post after August 3, day 10) follows the window rule: passed
+[window=employer spam=drop apps-post=first] edge E3 (spam-only poster) follows the spam rule: passed
+[window=employer spam=drop apps-post=first] edge E4 (two posts) follows the first-post rule: passed
+[window=employer spam=drop apps-post=first se=classical] table3.py finishes: passed
+[window=employer spam=drop apps-post=first se=classical] estimate file carries the made-up header line: passed
+[window=employer spam=drop apps-post=first se=classical] planted effect on posting inside the 95 percent interval: passed
+[window=employer spam=drop apps-post=first se=classical] percent effect equals b1/b0: passed
+[window=employer spam=drop apps-post=first se=hc1] table3.py finishes: passed
+[window=employer spam=drop apps-post=first se=hc1] estimate file carries the made-up header line: passed
+[window=employer spam=drop apps-post=first se=hc1] planted effect on posting inside the 95 percent interval: passed
+[window=employer spam=drop apps-post=first se=hc1] percent effect equals b1/b0: passed
+[window=employer spam=drop apps-post=all] build_outcomes.py finishes: passed
+[window=employer spam=drop apps-post=all] output carries the made-up header line: passed
+[window=employer spam=drop apps-post=all] one row per allocated employer: passed
+[window=employer spam=drop apps-post=all] outcomes are 0/1 where binary and num_apps is 0 without a post: passed
+[window=employer spam=drop apps-post=all] edge E1 (post on day 15) follows the window rule: passed
+[window=employer spam=drop apps-post=all] edge E2 (post after August 3, day 10) follows the window rule: passed
+[window=employer spam=drop apps-post=all] edge E3 (spam-only poster) follows the spam rule: passed
+[window=employer spam=drop apps-post=all] edge E4 (two posts) follows the first-post rule: passed
+[window=employer spam=drop apps-post=all se=classical] table3.py finishes: passed
+[window=employer spam=drop apps-post=all se=classical] estimate file carries the made-up header line: passed
+[window=employer spam=drop apps-post=all se=classical] planted effect on posting inside the 95 percent interval: passed
+[window=employer spam=drop apps-post=all se=classical] percent effect equals b1/b0: passed
+[window=employer spam=drop apps-post=all se=hc1] table3.py finishes: passed
+[window=employer spam=drop apps-post=all se=hc1] estimate file carries the made-up header line: passed
+[window=employer spam=drop apps-post=all se=hc1] planted effect on posting inside the 95 percent interval: passed
+[window=employer spam=drop apps-post=all se=hc1] percent effect equals b1/b0: passed
+[window=fixed spam=keep apps-post=first] build_outcomes.py finishes: passed
+[window=fixed spam=keep apps-post=first] output carries the made-up header line: passed
+[window=fixed spam=keep apps-post=first] one row per allocated employer: passed
+[window=fixed spam=keep apps-post=first] outcomes are 0/1 where binary and num_apps is 0 without a post: passed
+[window=fixed spam=keep apps-post=first] edge E1 (post on day 15) follows the window rule: passed
+[window=fixed spam=keep apps-post=first] edge E2 (post after August 3, day 10) follows the window rule: passed
+[window=fixed spam=keep apps-post=first] edge E3 (spam-only poster) follows the spam rule: passed
+[window=fixed spam=keep apps-post=first] edge E4 (two posts) follows the first-post rule: passed
+[window=fixed spam=keep apps-post=first se=classical] table3.py finishes: passed
+[window=fixed spam=keep apps-post=first se=classical] estimate file carries the made-up header line: passed
+[window=fixed spam=keep apps-post=first se=classical] planted effect on posting inside the 95 percent interval: passed
+[window=fixed spam=keep apps-post=first se=classical] percent effect equals b1/b0: passed
+[window=fixed spam=keep apps-post=first se=hc1] table3.py finishes: passed
+[window=fixed spam=keep apps-post=first se=hc1] estimate file carries the made-up header line: passed
+[window=fixed spam=keep apps-post=first se=hc1] planted effect on posting inside the 95 percent interval: passed
+[window=fixed spam=keep apps-post=first se=hc1] percent effect equals b1/b0: passed
+[window=fixed spam=keep apps-post=all] build_outcomes.py finishes: passed
+[window=fixed spam=keep apps-post=all] output carries the made-up header line: passed
+[window=fixed spam=keep apps-post=all] one row per allocated employer: passed
+[window=fixed spam=keep apps-post=all] outcomes are 0/1 where binary and num_apps is 0 without a post: passed
+[window=fixed spam=keep apps-post=all] edge E1 (post on day 15) follows the window rule: passed
+[window=fixed spam=keep apps-post=all] edge E2 (post after August 3, day 10) follows the window rule: passed
+[window=fixed spam=keep apps-post=all] edge E3 (spam-only poster) follows the spam rule: passed
+[window=fixed spam=keep apps-post=all] edge E4 (two posts) follows the first-post rule: passed
+[window=fixed spam=keep apps-post=all se=classical] table3.py finishes: passed
+[window=fixed spam=keep apps-post=all se=classical] estimate file carries the made-up header line: passed
+[window=fixed spam=keep apps-post=all se=classical] planted effect on posting inside the 95 percent interval: passed
+[window=fixed spam=keep apps-post=all se=classical] percent effect equals b1/b0: passed
+[window=fixed spam=keep apps-post=all se=hc1] table3.py finishes: passed
+[window=fixed spam=keep apps-post=all se=hc1] estimate file carries the made-up header line: passed
+[window=fixed spam=keep apps-post=all se=hc1] planted effect on posting inside the 95 percent interval: passed
+[window=fixed spam=keep apps-post=all se=hc1] percent effect equals b1/b0: passed
+[window=fixed spam=drop apps-post=first] build_outcomes.py finishes: passed
+[window=fixed spam=drop apps-post=first] output carries the made-up header line: passed
+[window=fixed spam=drop apps-post=first] one row per allocated employer: passed
+[window=fixed spam=drop apps-post=first] outcomes are 0/1 where binary and num_apps is 0 without a post: passed
+[window=fixed spam=drop apps-post=first] edge E1 (post on day 15) follows the window rule: passed
+[window=fixed spam=drop apps-post=first] edge E2 (post after August 3, day 10) follows the window rule: passed
+[window=fixed spam=drop apps-post=first] edge E3 (spam-only poster) follows the spam rule: passed
+[window=fixed spam=drop apps-post=first] edge E4 (two posts) follows the first-post rule: passed
+[window=fixed spam=drop apps-post=first se=classical] table3.py finishes: passed
+[window=fixed spam=drop apps-post=first se=classical] estimate file carries the made-up header line: passed
+[window=fixed spam=drop apps-post=first se=classical] planted effect on posting inside the 95 percent interval: passed
+[window=fixed spam=drop apps-post=first se=classical] percent effect equals b1/b0: passed
+[window=fixed spam=drop apps-post=first se=hc1] table3.py finishes: passed
+[window=fixed spam=drop apps-post=first se=hc1] estimate file carries the made-up header line: passed
+[window=fixed spam=drop apps-post=first se=hc1] planted effect on posting inside the 95 percent interval: passed
+[window=fixed spam=drop apps-post=first se=hc1] percent effect equals b1/b0: passed
+[window=fixed spam=drop apps-post=all] build_outcomes.py finishes: passed
+[window=fixed spam=drop apps-post=all] output carries the made-up header line: passed
+[window=fixed spam=drop apps-post=all] one row per allocated employer: passed
+[window=fixed spam=drop apps-post=all] outcomes are 0/1 where binary and num_apps is 0 without a post: passed
+[window=fixed spam=drop apps-post=all] edge E1 (post on day 15) follows the window rule: passed
+[window=fixed spam=drop apps-post=all] edge E2 (post after August 3, day 10) follows the window rule: passed
+[window=fixed spam=drop apps-post=all] edge E3 (spam-only poster) follows the spam rule: passed
+[window=fixed spam=drop apps-post=all] edge E4 (two posts) follows the first-post rule: passed
+[window=fixed spam=drop apps-post=all se=classical] table3.py finishes: passed
+[window=fixed spam=drop apps-post=all se=classical] estimate file carries the made-up header line: passed
+[window=fixed spam=drop apps-post=all se=classical] planted effect on posting inside the 95 percent interval: passed
+[window=fixed spam=drop apps-post=all se=classical] percent effect equals b1/b0: passed
+[window=fixed spam=drop apps-post=all se=hc1] table3.py finishes: passed
+[window=fixed spam=drop apps-post=all se=hc1] estimate file carries the made-up header line: passed
+[window=fixed spam=drop apps-post=all se=hc1] planted effect on posting inside the 95 percent interval: passed
+[window=fixed spam=drop apps-post=all se=hc1] percent effect equals b1/b0: passed
+estimator equals statsmodels OLS (classical): coefficients, standard errors, R2: passed
+estimator equals statsmodels OLS (hc1): coefficients, standard errors, R2: passed
+table3.py prints the Table 3 layout and its first line marks made-up data: passed
+
+Overall: passed (131 of 131 checks passed)

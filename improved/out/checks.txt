@@ -1,0 +1,28 @@
+Check of the estimator (code/table3.py) on Table 3, column 1, from printed counts
+Counts: control 26,781 posted of 90,276; treated 31,714 posted of 90,048
+(pages of the PDF; arms at PDF p. 9, posted counts in Table 23, PDF p. 57)
+Verdict: ours rounded to the printed digits equals the printed value.
+
+Standard errors: classical
+  coefficient on assignment: ours 0.055533, printed 0.056  [Table 3 col 1, PDF p. 26]  MATCH
+  its standard error: ours 0.002201, printed 0.002  [Table 3 col 1]  MATCH
+  constant (control mean): ours 0.296657, printed 0.297  [Table 3 col 1]  MATCH
+  its standard error: ours 0.001555, printed 0.002  [Table 3 col 1]  MATCH
+  R2: ours 0.003518, printed 0.004  [Table 3 col 1]  MATCH
+  observations: ours 180,324, printed 180324  [Table 3 col 1]  MATCH
+  percent effect b1/b0: ours 18.72, printed 19  [abstract, PDF p. 1; Section 6.1, PDF p. 26]  MATCH
+  stars on the coefficient: ours ***, printed ***  MATCH
+  percent effect 95% interval (delta method): [17.12, 20.32] (Figure 7 panel a plots it; no interval is printed in numbers)
+
+Standard errors: hc1
+  coefficient on assignment: ours 0.055533, printed 0.056  [Table 3 col 1, PDF p. 26]  MATCH
+  its standard error: ours 0.002201, printed 0.002  [Table 3 col 1]  MATCH
+  constant (control mean): ours 0.296657, printed 0.297  [Table 3 col 1]  MATCH
+  its standard error: ours 0.001520, printed 0.002  [Table 3 col 1]  MATCH
+  R2: ours 0.003518, printed 0.004  [Table 3 col 1]  MATCH
+  observations: ours 180,324, printed 180324  [Table 3 col 1]  MATCH
+  percent effect b1/b0: ours 18.72, printed 19  [abstract, PDF p. 1; Section 6.1, PDF p. 26]  MATCH
+  stars on the coefficient: ours ***, printed ***  MATCH
+  percent effect 95% interval (delta method): [17.13, 20.31] (Figure 7 panel a plots it; no interval is printed in numbers)
+
+Overall: all pairs match at the printed digits
