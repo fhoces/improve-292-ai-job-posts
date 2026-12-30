@@ -5,8 +5,8 @@
 | Study | More, but Worse: The Marketplace Effects of AI-Generated Job Posts (earlier title: Generative AI and Labor Market Matching Efficiency) |
 | Authors | Emma Wiles and John J. Horton, 2026 (earlier edition 2025) |
 | Version used | Working paper, draft of September 4, 2026, https://www.emmawiles.com/storage/jobot.pdf |
-| Census score before | 3 of 7: method described in detail; no code or data published |
-| Census score after | 4 of 7: code written by the census project, not run on the authors' data; mark "our code" |
+| Census score before | 2 of 6: method described in detail; no code or data published |
+| Census score after | 3 of 6: code written by the census project, not run on the authors' data; mark "our code" |
 | Date | 18 December 2026 (searches, code, checks); 21 December 2026 (checks run a second time, this report) |
 | Done by | Claude Opus 5.5 (searches, plan, code and checks) and Claude Opus 5.6 (second run of the checks, report), under the census project's improvement protocol |
 | Cost | 7.29 dollars at API list prices: 6.48 for the plan, code and checks of 18 December and 0.81 for the second check. The estimate before the work was 3 to 8 dollars |
@@ -15,7 +15,7 @@
 The paper is a field experiment in one online labor market. New employers were offered an AI-written first draft of
 their job post, and they were 19 percent more likely to post a job (Table 3, column 1: 0.056 on a control mean of
 0.297). The authors published no code and no data. This work adds Python code from the raw records to Table 3, which
-would move the study from 3 to 4 of 7: code now exists, though it cannot be run without the platform's records.
+would move the study from 2 to 3 of 6: code now exists, though it cannot be run without the platform's records.
 
 ## 2. What the authors published
 The paper only. It has no data or code availability statement. Places searched on 18 December 2026:
